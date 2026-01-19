@@ -1,0 +1,17 @@
+<table>
+  <thead>
+    <tr>
+      <th *ngFor="let col of columns">{{ col }}</th>
+      <th *ngIf="edit.observers.length || delete.observers.length">Acciones</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let row of data">
+      <td *ngFor="let col of columns">{{ row[col] }}</td>
+      <td *ngIf="edit.observers.length || delete.observers.length">
+        <button *ngIf="edit.observers.length" (click)="edit.emit(row)" style="margin-right: 0.5rem;">✏️</button>
+        <button *ngIf="delete.observers.length" (click)="delete.emit(row)">🗑️</button>
+      </td>
+    </tr>
+  </tbody>
+</table>

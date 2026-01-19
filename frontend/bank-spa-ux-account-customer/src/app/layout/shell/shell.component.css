@@ -1,0 +1,94 @@
+
+.layout-container {
+  display: flex;
+  height: 100vh;
+}
+.sidebar {
+  background: linear-gradient(180deg, #031031 0%, #031031 100%);
+  color: #fff;
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 0;
+}
+.sidebar-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.5rem 1rem 1rem 1rem;
+}
+.sidebar-logo {
+  width: 38px;
+  margin-right: 10px;
+}
+.sidebar-title {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 2rem;
+
+}
+.sidebar-nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 0 20px 20px 0;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  transition: background 0.2s;
+}
+.sidebar-nav a.active, .sidebar-nav a:hover {
+  background: #fff;
+  color: #2563a6;
+  font-weight: bold;
+}
+.sidebar-nav .icon {
+  margin-right: 0.7rem;
+  font-size: 1.2rem;
+}
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #f5f7fa;
+  min-width: 0;
+}
+.main-header {
+  background: #174075;
+  color: #fff;
+  padding: 1.2rem 2rem 0.7rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.main-header h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0 0 0.5rem 0;
+}
+.main-nav {
+  display: flex;
+  gap: 2rem;
+  margin-top: 0.2rem;
+}
+.main-nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: text-decoration 0.2s;
+}
+.main-nav a.active, .main-nav a:hover {
+  text-decoration: underline;
+}
+main {
+  flex: 1;
+  padding: 2rem;
+  overflow: auto;
+}

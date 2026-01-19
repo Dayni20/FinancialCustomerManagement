@@ -1,0 +1,22 @@
+<div class="layout-container">
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h1>🏦</h1>
+    </div>
+    <nav class="sidebar-nav">
+      <a routerLink="/home" routerLinkActive="active"><span class="icon">🏠</span> Home</a>
+      <a routerLink="/clientes" routerLinkActive="active"><span class="icon">👤</span> Clientes</a>
+      <a routerLink="/cuentas" routerLinkActive="active"><span class="icon">💳</span> Cuentas</a>
+      <a routerLink="/movimientos" routerLinkActive="active"><span class="icon">🔄</span> Movimientos</a>
+      <a routerLink="/reportes" routerLinkActive="active"><span class="icon">📋</span> Reportes</a>
+    </nav>
+  </aside>
+  <section class="main-content">
+    <header class="main-header">
+      <h1>Portal Cliente</h1>
+    </header>
+    <main>
+      <router-outlet></router-outlet>
+    </main>
+  </section>
+</div>

@@ -1,0 +1,16 @@
+version: '3.8'
+services:
+  frontend:
+    build:
+      context: ./frontend/bank-spa-ux-account-customer
+    ports:
+      - "4200:80"
+    depends_on:
+      - backend
+  backend:
+    build:
+      context: ./backend/bank-msa-bs-account-customer-api
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker

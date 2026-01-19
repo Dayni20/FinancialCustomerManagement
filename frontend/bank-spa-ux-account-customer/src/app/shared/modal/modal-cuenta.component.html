@@ -1,0 +1,20 @@
+<div class="modal-backdrop">
+  <div class="modal">
+    <h3>{{ model.accountId ? 'Editar' : 'Nueva' }} Cuenta</h3>
+    <form (ngSubmit)="guardar()">
+      <label *ngIf="model.accountId">Número de Cuenta <input [(ngModel)]="model.accountNumber" name="accountNumber" required disabled /></label>
+      <label>Tipo
+        <select [(ngModel)]="model.accountType" name="accountType" required [disabled]="!!model.accountId">
+          <option value="SAVINGS">Ahorros</option>
+          <option value="CHECKING">Corriente</option>
+        </select>
+      </label>
+      <label>Saldo Inicial <input type="number" [(ngModel)]="model.initialAmount" name="initialAmount" [disabled]="!!model.accountId" /></label>
+      <label>Estado <input type="checkbox" [(ngModel)]="model.status" name="status" /></label>
+      <label>ID Cliente <input type="number" [(ngModel)]="model.customerId" name="customerId" [disabled]="!!model.accountId" /></label>
+      <div *ngIf="error" class="error">{{ error }}</div>
+      <button type="submit">Guardar</button>
+      <button type="button" (click)="close.emit()">Cancelar</button>
+    </form>
+  </div>
+</div>

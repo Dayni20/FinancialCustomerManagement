@@ -1,0 +1,12 @@
+<div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem;">
+	<h2>Cuentas</h2>
+	<button (click)="nuevo()" style="background: #ffc107; color: #222; font-weight: bold; border: none; padding: 0.5rem 1.5rem; border-radius: 4px; cursor: pointer;">Nuevo</button>
+</div>
+<div *ngIf="error" class="error">{{ error }}</div>
+<app-table [columns]="['accountNumber','accountType','initialAmount','status','customerId']"
+						 [data]="cuentas"
+						 (edit)="editar($event)"
+						 (delete)="eliminar($event.accountId)">
+</app-table>
+<!-- TODO: Modal for Cuenta, currently using Cliente modal as placeholder -->
+<app-modal-cuenta *ngIf="showModal" [cuenta]="cuentaSeleccionada" (close)="cerrarModal()" (save)="guardar($event)"></app-modal-cuenta>

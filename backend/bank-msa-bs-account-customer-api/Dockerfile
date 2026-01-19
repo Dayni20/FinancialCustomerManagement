@@ -1,5 +1,5 @@
 # Dockerfile para aplicación Spring Boot
-FROM openjdk:21-jdk-slim
+FROM openjdk:21-jdk
 
 # Crear directorio de la aplicación
 WORKDIR /app
@@ -8,7 +8,7 @@ WORKDIR /app
 COPY build/libs/*.jar app.jar
 
 # Exponer el puerto
-EXPOSE 8081
+EXPOSE 8080
 
 # Variables de entorno por defecto
 ENV SPRING_PROFILES_ACTIVE=docker

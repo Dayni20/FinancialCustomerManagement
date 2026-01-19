@@ -1,0 +1,19 @@
+<h2>Reportes</h2>
+<div *ngIf="error" class="error">{{ error }}</div>
+<form (ngSubmit)="buscarReporte()" style="margin-bottom: 1rem; display: flex; gap: 1rem; align-items: flex-end;">
+	<label>
+		Cliente ID
+		<input type="number" [(ngModel)]="params.customerId" name="customerId" required />
+	</label>
+	<label>
+		Fecha inicio
+		<input type="date" [(ngModel)]="params.startDate" name="startDate" required />
+	</label>
+	<label>
+		Fecha fin
+		<input type="date" [(ngModel)]="params.endDate" name="endDate" required />
+	</label>
+	<button type="submit">Buscar</button>
+	<button type="button" (click)="descargarPDF()">Descargar PDF</button>
+</form>
+<app-table [columns]="['fecha','cliente','numeroCuenta','tipo','saldoInicial','estado','movimiento','saldoDisponible']" [data]="reportes"></app-table>

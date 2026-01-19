@@ -1,0 +1,19 @@
+<div class="modal-backdrop">
+  <div class="modal">
+    <h3>{{ model.movementId ? 'Editar' : 'Nuevo' }} Movimiento</h3>
+    <form (ngSubmit)="guardar()">
+      <label>Número de Cuenta <input type="text" [(ngModel)]="model.accountNumber" name="accountNumber" required /></label>
+      <label>Fecha <input type="date" [(ngModel)]="model.date" name="date" required /></label>
+      <label>Tipo
+        <select [(ngModel)]="model.transactionType" name="transactionType" required>
+          <option value="CREDIT">Crédito</option>
+          <option value="DEBIT">Débito</option>
+        </select>
+      </label>
+      <label>Valor <input type="number" [(ngModel)]="model.amount" name="amount" /></label>
+      <div *ngIf="error" class="error">{{ error }}</div>
+      <button type="submit">Guardar</button>
+      <button type="button" (click)="close.emit()">Cancelar</button>
+    </form>
+  </div>
+</div>

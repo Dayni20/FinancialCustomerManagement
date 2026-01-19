@@ -1,0 +1,46 @@
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+.home-logo {
+  width: 180px;
+  margin-bottom: 1.5rem;
+}
+.home-stats {
+  display: flex;
+  gap: 2rem;
+  margin: 1.5rem 0 1.2rem 0;
+  font-size: 1.1rem;
+  color: #c2185b;
+  font-family: 'Fira Mono', 'Consolas', monospace;
+}
+.stat-item {
+  background: #f7f7fa;
+  border-radius: 18px;
+  padding: 0.5rem 1.2rem;
+  border: 1px solid #e0e0e0;
+  font-weight: 500;
+}
+.home-list {
+  margin: 0 0 1rem 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+.home-list li {
+  margin-bottom: 0.3rem;
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+}
+.home-list .icon {
+  margin-right: 0.5rem;
+  font-size: 1.1rem;
+}
+.descripcion {
+  margin-top: 2rem;
+  text-align: center;
+}
